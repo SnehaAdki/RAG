@@ -85,4 +85,4 @@ def ingest_pdf(pdf_path):
 
 
 if __name__ == "__main__":
-    ingest_pdf(BASE_DIR / "local-rag" / "documents" / "sample.pdf")
+    ingest_pdf("/workspaces/RAG/local-rag/documents/sample.pdf")

@@ -33,7 +33,7 @@ def retrieve_documents(question, top_k=3):
 
 def generate_answer(question):
     results = retrieve_documents(question)
-    breakpoint()
+    
     documents = results["documents"][0]
     metadatas = results["metadatas"][0]
     if not documents:
@@ -67,7 +67,7 @@ def generate_answer(question):
         },
         timeout=180
     )
-    breakpoint()
+    
     response.raise_for_status()
     return response.json()["response"]
 
